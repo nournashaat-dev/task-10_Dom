@@ -105,7 +105,6 @@ if (savedFont) {
   );
   document.body.classList.add("font-" + savedFont);
 }
-// theme colors
 
 /************scrollSpy********** */
 var links = document.querySelectorAll(".nav-links a");
